@@ -1,6 +1,6 @@
 **Navigation** [Home (Self-Assessment)](index.md) | [Code Review Video](code-review.md) | [Enhancement 1: Software Design](enhancement-1.md) | [Enhancement 2: Algorithms](enhancement-2.md) | [Enhancement 3: Databases](enhancement-3.md)
 
-# Professional Self-Assessment
+# Professional Self-Assessment 
 
 ## Part A: Professional Introduction & Program-Wide Growth
 
