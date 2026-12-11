@@ -10,7 +10,7 @@
 
 ## System Architecture Diagram
 
-![Architecture image.](assets/Architecture.drawio.jpg)
+![Architecture image.](assets/Architecture.drawio.png)
 
 *Figure 1: Architecture connecting the Python/Tkinter desktop companion application and the Android mobile application through the local HTTP sync bridge.*
 
