@@ -45,4 +45,4 @@ Together, the Code Review, original and enhanced codebases, narratives, and this
 - [Informal Code Review Video & Summary](code-review.md)
 - [Original CS-360 Android Artifact (Baseline Code)](https://github.com/Avallas-Arts/avallas-arts.github.io/tree/main/artifacts/original-cs360)
 - [Enhanced Desktop Application (Python / Tkinter / MongoDB)](https://github.com/Avallas-Arts/avallas-arts.github.io/tree/main/artifacts/enhanced-desktop)
-- [Enhanced Android Application (Java / SQLite / Sync Client)](https://github.com/Avallas-Arts/avallas-arts.github.io/tree/main/artifacts/enhanced-android)
+- [Enhanced Android Application (Java / SQLite / Sync Client)](https://github.com/Avallas-Arts/avallas-arts.github.io/tree/main/artifacts/enhanced-mobile)
