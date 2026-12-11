@@ -10,7 +10,7 @@
 
 ## Database Architecture Diagram
 
-![Database Architecture Diagram for SQLite and MongoDB](assets/DatabaseArchitecture.drawio.jpg)
+![Database Architecture Diagram for SQLite and MongoDB](assets/DatabaseArchitecture.drawio.png)
 
 *Figure 1: Side-by-side schema comparison of the upgraded Android SQLite inventory table and the desktop MongoDB inventory_items collection.*
 
