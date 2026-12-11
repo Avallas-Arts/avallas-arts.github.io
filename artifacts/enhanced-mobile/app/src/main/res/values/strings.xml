@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">InventoryApp</string>
+    <string name="app_name_txt">Inventory App</string>
+    <string name="item_name_placeholder">Item Name</string>
+    <string name="default_quantity">0</string>
+    <string name="button_decrease">-</string>
+    <string name="button_increase">+</string>
+    <string name="button_delete">Del</string>
+    <string name="sms_permissions">SMS Permission Required</string>
+    <string name="sms_message_popup">This application requires permission to send SMS messages so it can automatically notify you when an item\'s inventory is reduced to zero.</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_deny">Deny</string>
+    <string name="username_txt">Username</string>
+    <string name="password_txt">Password</string>
+    <string name="show_password">Show password</string>
+    <string name="login_txt">Login</string>
+    <string name="new_user_txt">New user</string>
+    <string name="new_item_txt">Add new item</string>
+    <string name="add_new_txt">Add New Inventory Item</string>
+    <string name="qty_txt">Qty</string>
+    <string name="quantity_txt">Quantity</string>
+    <string name="actions_txt">Actions</string>
+    <string name="desc_txt">Description</string>
+    <string name="cancel_txt">Cancel</string>
+    <string name="save_txt">Save Item</string>
+    <string name="sync_desktop">Sync Desktop</string>
+</resources>
